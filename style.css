@@ -970,3 +970,7 @@ code {
     height: 50%;
   }
 }
+
+.workspace-photo { max-width: 900px; margin: 2rem auto; overflow: hidden; }
+.workspace-photo img { display: block; width: 100%; height: auto; }
+.workspace-photo figcaption { padding: 0.8rem 1rem; font-size: 0.8rem; }
